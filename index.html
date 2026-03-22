@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stage7 Growth: Criação de Landing Pages, Sites Profissionais e E-commerces de Alta Conversão. Transformamos visitantes em clientes com estratégias avançadas de CRO, neurovendas e gatilhos mentais.">
+    <meta name="keywords" content="stage7 growth, landing page, site profissional, e-commerce, CRO, conversão, vendas, web design, UI/UX, copywriting, otimização de conversão">
+    <meta name="author" content="Stage7 Growth">
+    <meta property="og:title" content="Stage7 Growth | Landing Pages, Sites e E-commerces que Convertem">
+    <meta property="og:description" content="Soluções web estratégicas com foco total em conversão e resultados mensuráveis. Transforme sua presença digital em vendas reais.">
+    <meta property="og:type" content="website">
+    <title>Stage7 Growth | Landing Pages que Convertem +237% | Sites & E-commerces de Alta Conversão</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            --neon-green: #00ff88;
+            --neon-glow: 0 0 10px rgba(0, 255, 136, 0.3), 0 0 20px rgba(0, 255, 136, 0.2);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        
+        .text-gradient {
+            background: linear-gradient(90deg, #ffffff 0%, #00ff88 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .neon-glow {
+            box-shadow: var(--neon-glow);
+        }
+        
+        .neon-text {
+            text-shadow: 0 0 10px rgba(0, 255, 136, 0.7), 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 255, 136, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 255, 136, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 255, 136, 0); }
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .gradient-border {
+            position: relative;
+            border: 2px solid transparent;
+            background: linear-gradient(#0a0a0a, #0a0a0a) padding-box,
+                        linear-gradient(90deg, #00ff88, #ffffff) border-box;
+        }
+        
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background: rgba(10, 10, 10, 0.7);
+            border: 1px solid rgba(0, 255, 136, 0.1);
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 255, 136, 0.2);
+        }
+        
+        .bg-grid {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+        
+        .bg-grid-white {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 100px 100px;
+        }
+        
+        .stage7-gradient {
+            background: linear-gradient(135deg, #00ff88 0%, #00cc6a 25%, #00994c 50%, #00662e 75%, #003317 100%);
+            background-size: 200% 200%;
+            animation: gradient-shift 8s ease infinite;
+        }
+        
+        @keyframes gradient-shift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .text-stage7 {
+            background: linear-gradient(90deg, #00ff88, #00cc6a, #00994c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            background-size: 200% auto;
+            animation: text-gradient 3s ease-in-out infinite;
+        }
+        
+        @keyframes text-gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #00ff88;
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00cc6a;
+        }
+        
+        /* Section spacing */
+        .section-spacing {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .section-spacing {
+                padding-top: 3rem;
+                padding-bottom: 3rem;
+            }
+        }
+        
+        /* Form styles */
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #00ff88;
+            box-shadow: 0 0 0 3px rgba(0, 255, 136, 0.1);
+        }
+        
+        /* FAQ accordion */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+        
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+    </style>
+    
+    <!-- Favicon as SVG -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+</head>
+<body class="min-h-screen bg-gradient-to-br from-gray-950 via-black to-gray-950 text-white overflow-x-hidden">
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Animated background elements -->
+        <div class="absolute inset-0 bg-gradient-to-br from-green-500/5 via-transparent to-emerald-600/5"></div>
+        <div class="absolute top-20 left-10 w-72 h-72 bg-green-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-emerald-600/10 rounded-full blur-3xl"></div>
+        
+        <!-- Grid pattern -->
+        <div class="absolute inset-0 bg-grid"></div>
+        
+        <div class="container mx-auto px-4 py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <!-- Badge -->
+                    <div class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-green-500/20 to-emerald-600/20 border border-green-500/30 mb-6">
+                        <i class="fas fa-fire text-green-400 mr-2"></i>
+                        <span class="text-sm font-semibold text-green-300">CONVERSÃO GARANTIDA +237%</span>
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-black mb-6 leading-tight">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-green-400 via-emerald-400 to-green-300">
+                            Landing Pages
+                        </span>
+                        <br>
+                        <span class="text-white">que transformam</span>
+                        <br>
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-green-300 via-emerald-300 to-green-200">
+                            cliques em clientes
+                        </span>
+                    </h1>
+                    
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        Desenvolvemos <span class="text-green-400 font-semibold">Landing Pages, Sites Profissionais e E-commerces</span> com estratégias avançadas de CRO e neurovendas que garantem conversões acima da média do mercado.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                        <a href="https://wa.me/5574981264470?text=Olá! Quero transformar cliques em clientes!" target="_blank" class="px-8 py-4 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-xl shadow-2xl shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 group flex items-center justify-center hover-lift">
+                            <span>Quero +237% de Conversão</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        
+                        <button onclick="scrollToSection('services')" class="px-8 py-4 bg-gray-900/50 border border-gray-700 text-white font-bold rounded-xl hover:border-green-500/50 transition-all duration-300 hover-lift">
+                            Ver Serviços Premium
+                        </button>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="text-center p-4 bg-gray-900/30 rounded-xl border border-gray-800">
+                            <div class="text-2xl font-bold text-green-400">237%</div>
+                            <div class="text-sm text-gray-400 mt-1">Aumento em Conversão</div>
+                        </div>
+                        <div class="text-center p-4 bg-gray-900/30 rounded-xl border border-gray-800">
+                            <div class="text-2xl font-bold text-green-400">48h</div>
+                            <div class="text-sm text-gray-400 mt-1">Entrega Rápida</div>
+                        </div>
+                        <div class="text-center p-4 bg-gray-900/30 rounded-xl border border-gray-800">
+                            <div class="text-2xl font-bold text-green-400">100%</div>
+                            <div class="text-sm text-gray-400 mt-1">Satisfação</div>
+                        </div>
+                        <div class="text-center p-4 bg-gray-900/30 rounded-xl border border-gray-800">
+                            <div class="text-2xl font-bold text-green-400">∞</div>
+                            <div class="text-sm text-gray-400 mt-1">Suporte Especializado</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Image/Visual -->
+                <div class="relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-green-500/20">
+                        <div class="absolute inset-0 bg-gradient-to-br from-green-500/20 to-emerald-600/20"></div>
+                        <div class="relative p-8 bg-gray-900/90 backdrop-blur-sm">
+                            <!-- Mockup device -->
+                            <div class="relative mx-auto w-full max-w-md">
+                                <div class="relative rounded-2xl overflow-hidden border border-gray-700 bg-gray-950 p-2">
+                                    <div class="h-6 bg-gray-900 rounded-t-lg flex items-center px-4">
+                                        <div class="flex gap-1">
+                                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                        </div>
+                                    </div>
+                                    <div class="aspect-video bg-gradient-to-br from-gray-900 to-black rounded-b-lg p-4 flex items-center justify-center">
+                                        <div class="text-center">
+                                            <div class="inline-block p-3 rounded-full bg-gradient-to-r from-green-500/20 to-emerald-600/20 mb-4">
+                                                <i class="fas fa-gem text-3xl text-green-400"></i>
+                                            </div>
+                                            <h3 class="text-xl font-bold text-white mb-2">Stage7 Growth</h3>
+                                            <p class="text-green-400 font-semibold">+237% CONVERSÃO</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Floating elements -->
+                                <div class="absolute -top-4 -right-4 p-3 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600 shadow-lg float-animation">
+                                    <i class="fas fa-chart-line text-xl"></i>
+                                </div>
+                                
+                                <div class="absolute -bottom-4 -left-4 p-3 rounded-xl bg-gradient-to-r from-emerald-500 to-green-600 shadow-lg float-animation" style="animation-delay: 0.5s;">
+                                    <i class="fas fa-users text-xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Glow effect -->
+                    <div class="absolute -inset-4 bg-gradient-to-r from-green-500/20 to-emerald-600/20 blur-3xl -z-10"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 float-animation">
+            <div class="text-gray-400 flex flex-col items-center">
+                <span class="text-sm mb-2">Scroll</span>
+                <div class="w-6 h-10 border-2 border-gray-700 rounded-full flex justify-center">
+                    <div class="w-1 h-3 bg-green-500 rounded-full mt-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-red-500/20 to-red-900/20 border border-red-500/30 mb-4">
+                    <i class="fas fa-fire text-red-400 mr-2"></i>
+                    <span class="text-sm font-semibold text-red-300">ALERTA CRÍTICO</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                    Seu site está perdendo <span class="bg-clip-text text-transparent bg-gradient-to-r from-red-400 to-orange-400">clientes todos os dias?</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Descubra os 5 erros fatais que estão destruindo suas conversões e como corrigi-los.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="bg-gradient-to-br from-red-500/20 to-red-900/20 backdrop-blur-sm rounded-2xl p-6 border border-red-500/30 hover:scale-105 transition-all duration-300 hover-lift">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="p-4 rounded-xl bg-gradient-to-br from-red-500/40 to-red-900/40 mb-4">
+                            <i class="fas fa-chart-line text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Baixa Taxa de Conversão</h3>
+                        <p class="text-sm text-gray-300">Visitantes não se transformam em clientes</p>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-orange-500/20 to-orange-900/20 backdrop-blur-sm rounded-2xl p-6 border border-orange-500/30 hover:scale-105 transition-all duration-300 hover-lift">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="p-4 rounded-xl bg-gradient-to-br from-orange-500/40 to-orange-900/40 mb-4">
+                            <i class="fas fa-mobile-alt text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Site Não Responsivo</h3>
+                        <p class="text-sm text-gray-300">Perde 60% dos acessos mobile</p>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-yellow-500/20 to-yellow-900/20 backdrop-blur-sm rounded-2xl p-6 border border-yellow-500/30 hover:scale-105 transition-all duration-300 hover-lift">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="p-4 rounded-xl bg-gradient-to-br from-yellow-500/40 to-yellow-900/40 mb-4">
+                            <i class="fas fa-clock text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Carregamento Lento</h3>
+                        <p class="text-sm text-gray-300">53% dos usuários abandonam sites lentos</p>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-blue-500/20 to-blue-900/20 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:scale-105 transition-all duration-300 hover-lift">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="p-4 rounded-xl bg-gradient-to-br from-blue-500/40 to-blue-900/40 mb-4">
+                            <i class="fas fa-users text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Falta de Confiança</h3>
+                        <p class="text-sm text-gray-300">Design amador afasta clientes</p>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-purple-500/20 to-purple-900/20 backdrop-blur-sm rounded-2xl p-6 border border-purple-500/30 hover:scale-105 transition-all duration-300 hover-lift">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="p-4 rounded-xl bg-gradient-to-br from-purple-500/40 to-purple-900/40 mb-4">
+                            <i class="fas fa-shopping-cart text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Checkout Complexo</h3>
+                        <p class="text-sm text-gray-300">Carrinhos abandonados por dificuldade</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-2xl font-bold text-white mb-6">
+                    <span class="text-green-400">Solução:</span> Eliminamos esses problemas com estratégias comprovadas
+                </p>
+                <a href="https://wa.me/5574981264470?text=Olá! Quero resolver os problemas do meu site!" target="_blank" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-xl shadow-lg shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 hover-lift">
+                    <i class="fab fa-whatsapp mr-2"></i>
+                    Quero Corrigir Meu Site Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-green-500/20 to-emerald-600/20 border border-green-500/30 mb-4">
+                    <i class="fas fa-gem text-green-400 mr-2"></i>
+                    <span class="text-sm font-semibold text-green-300">SERVIÇOS PREMIUM</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                    Soluções que <span class="bg-clip-text text-transparent bg-gradient-to-r from-green-400 to-emerald-400">convertem visitantes em clientes</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Desenvolvemos cada projeto com foco absoluto em resultados mensuráveis e ROI positivo.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8 mb-20">
+                <!-- Landing Pages Card -->
+                <div class="relative rounded-3xl overflow-hidden border-2 border-green-500 bg-gradient-to-br from-gray-900/50 to-black/50 backdrop-blur-sm hover:shadow-2xl hover:shadow-green-500/20 transition-all duration-300 hover-lift">
+                    <div class="absolute top-4 right-4 px-4 py-1 bg-gradient-to-r from-green-500 to-emerald-600 text-white text-sm font-bold rounded-full">
+                        MAIS POPULAR
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="p-4 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-900/20 mr-4">
+                                <i class="fas fa-rocket text-3xl text-green-400"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white">Landing Pages Otimizadas</h3>
+                        </div>
+                        
+                        <p class="text-gray-300 mb-6">Páginas de conversão máxima com estratégias avançadas de CRO e neurovendas.</p>
+                        
+                        <div class="mb-8">
+                            <h4 class="text-lg font-semibold text-white mb-4">Benefícios Inclusos:</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Copywriting persuasivo</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Design focado em conversão</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Testes A/B integrados</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Otimização para dispositivos móveis</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Integração com ferramentas de análise</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Taxa de conversão garantida +237%</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <div class="text-3xl font-bold text-white mb-2">Orçamento Personalizado</div>
+                            <p class="text-gray-400 text-sm">Valor conforme escopo e complexidade do projeto</p>
+                        </div>
+                        
+                        <a href="https://wa.me/5574981264470?text=Olá! Tenho interesse no serviço: Landing Pages Otimizadas" target="_blank" class="block w-full py-4 text-center bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300 hover-lift">
+                            Solicitar Orçamento
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Sites Institucionais Card -->
+                <div class="relative rounded-3xl overflow-hidden border border-gray-800 bg-gradient-to-br from-gray-900/50 to-black/50 backdrop-blur-sm hover:shadow-2xl hover:shadow-green-500/20 transition-all duration-300 hover-lift">
+                    <div class="p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="p-4 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-900/20 mr-4">
+                                <i class="fas fa-code text-3xl text-green-400"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white">Sites Institucionais</h3>
+                        </div>
+                        
+                        <p class="text-gray-300 mb-6">Presença digital profissional que transmite confiança e autoridade.</p>
+                        
+                        <div class="mb-8">
+                            <h4 class="text-lg font-semibold text-white mb-4">Benefícios Inclusos:</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Design exclusivo e moderno</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>SEO técnico implementado</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Performance otimizada</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Sistema de gerenciamento de conteúdo</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Integração com redes sociais</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Certificado SSL incluído</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <div class="text-3xl font-bold text-white mb-2">Orçamento Personalizado</div>
+                            <p class="text-gray-400 text-sm">Valor conforme escopo e complexidade do projeto</p>
+                        </div>
+                        
+                        <a href="https://wa.me/5574981264470?text=Olá! Tenho interesse no serviço: Sites Institucionais" target="_blank" class="block w-full py-4 text-center bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300 hover-lift">
+                            Solicitar Orçamento
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- E-commerces Card -->
+                <div class="relative rounded-3xl overflow-hidden border-2 border-green-500 bg-gradient-to-br from-gray-900/50 to-black/50 backdrop-blur-sm hover:shadow-2xl hover:shadow-green-500/20 transition-all duration-300 hover-lift">
+                    <div class="absolute top-4 right-4 px-4 py-1 bg-gradient-to-r from-green-500 to-emerald-600 text-white text-sm font-bold rounded-full">
+                        MAIS POPULAR
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="p-4 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-900/20 mr-4">
+                                <i class="fas fa-shopping-cart text-3xl text-green-400"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white">E-commerces Estratégicos</h3>
+                        </div>
+                        
+                        <p class="text-gray-300 mb-6">Lojas virtuais que vendem 24/7 com checkout otimizado e alta conversão.</p>
+                        
+                        <div class="mb-8">
+                            <h4 class="text-lg font-semibold text-white mb-4">Benefícios Inclusos:</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Plataforma personalizada</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Gateway de pagamento integrado</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Sistema de gestão de pedidos</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Relatórios avançados de vendas</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Marketing automation</span>
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                    <span>Suporte técnico especializado</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <div class="text-3xl font-bold text-white mb-2">Orçamento Personalizado</div>
+                            <p class="text-gray-400 text-sm">Valor conforme escopo e complexidade do projeto</p>
+                        </div>
+                        
+                        <a href="https://wa.me/5574981264470?text=Olá! Tenho interesse no serviço: E-commerces Estratégicos" target="_blank" class="block w-full py-4 text-center bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300 hover-lift">
+                            Solicitar Orçamento
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Process Section -->
+            <div class="bg-gradient-to-br from-gray-900/80 to-black/80 backdrop-blur-lg rounded-3xl p-8 border border-green-500/20">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl font-bold text-white mb-4">Processo de Trabalho Estratégico</h3>
+                    <p class="text-gray-400 max-w-2xl mx-auto">Metodologia comprovada que garante resultados excepcionais em cada projeto</p>
+                </div>
+                
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="text-center p-6 bg-gray-900/30 rounded-2xl border border-gray-800 hover:border-green-500/50 transition-all duration-300 hover-lift">
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold text-lg mb-4">
+                            01
+                        </div>
+                        <div class="p-3 rounded-xl bg-gradient-to-br from-green-500/10 to-emerald-900/10 inline-flex mb-4">
+                            <i class="fas fa-lightbulb text-2xl text-green-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Diagnóstico</h4>
+                        <p class="text-gray-400">Análise profunda do mercado e concorrência</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gray-900/30 rounded-2xl border border-gray-800 hover:border-green-500/50 transition-all duration-300 hover-lift">
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold text-lg mb-4">
+                            02
+                        </div>
+                        <div class="p-3 rounded-xl bg-gradient-to-br from-green-500/10 to-emerald-900/10 inline-flex mb-4">
+                            <i class="fas fa-chart-line text-2xl text-green-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Planejamento</h4>
+                        <p class="text-gray-400">Estratégia personalizada de conversão</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gray-900/30 rounded-2xl border border-gray-800 hover:border-green-500/50 transition-all duration-300 hover-lift">
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold text-lg mb-4">
+                            03
+                        </div>
+                        <div class="p-3 rounded-xl bg-gradient-to-br from-green-500/10 to-emerald-900/10 inline-flex mb-4">
+                            <i class="fas fa-code text-2xl text-green-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Desenvolvimento</h4>
+                        <p class="text-gray-400">Código otimizado e design premium</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gray-900/30 rounded-2xl border border-gray-800 hover:border-green-500/50 transition-all duration-300 hover-lift">
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold text-lg mb-4">
+                            04
+                        </div>
+                        <div class="p-3 rounded-xl bg-gradient-to-br from-green-500/10 to-emerald-900/10 inline-flex mb-4">
+                            <i class="fas fa-tachometer-alt text-2xl text-green-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Otimização</h4>
+                        <p class="text-gray-400">Testes e ajustes para máxima conversão</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-purple-500/20 to-purple-900/20 border border-purple-500/30 mb-4">
+                    <i class="fas fa-star text-purple-400 mr-2"></i>
+                    <span class="text-sm font-semibold text-purple-300">PROVA SOCIAL</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                    Resultados que <span class="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-400">falam por si</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Empresas que transformaram seus negócios com nossas soluções estratégicas
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8 mb-20">
+                <!-- Testimonial 1 -->
+                <div class="bg-gradient-to-br from-gray-900/80 to-black/80 backdrop-blur-sm rounded-3xl p-8 border border-gray-800 hover:border-purple-500/50 transition-all duration-300 hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 flex items-center justify-center text-white font-bold mr-4">
+                            C
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-white">Carlos Silva</h4>
+                            <p class="text-gray-400 text-sm">CEO & Founder • TechStart Solutions</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-300 mb-6 italic">"Após implementar a landing page da Stage7, nossas conversões aumentaram 237% em apenas 30 dias. O ROI foi impressionante!"</p>
+                    
+                    <div class="flex items-center justify-between">
+                        <div class="flex">
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                        </div>
+                        <div class="px-4 py-2 bg-gradient-to-r from-green-500/20 to-emerald-900/20 rounded-full">
+                            <span class="text-green-400 font-bold">+237% Conversão</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gradient-to-br from-gray-900/80 to-black/80 backdrop-blur-sm rounded-3xl p-8 border border-gray-800 hover:border-purple-500/50 transition-all duration-300 hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 flex items-center justify-center text-white font-bold mr-4">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-white">Amanda Costa</h4>
+                            <p class="text-gray-400 text-sm">Diretora de Marketing • Moda Elegante</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-300 mb-6 italic">"Nosso e-commerce teve um crescimento de 180% nas vendas após a otimização. O checkout simplificado fez toda diferença!"</p>
+                    
+                    <div class="flex items-center justify-between">
+                        <div class="flex">
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                        </div>
+                        <div class="px-4 py-2 bg-gradient-to-r from-green-500/20 to-emerald-900/20 rounded-full">
+                            <span class="text-green-400 font-bold">+180% Vendas</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gradient-to-br from-gray-900/80 to-black/80 backdrop-blur-sm rounded-3xl p-8 border border-gray-800 hover:border-purple-500/50 transition-all duration-300 hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 flex items-center justify-center text-white font-bold mr-4">
+                            R
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-white">Roberto Lima</h4>
+                            <p class="text-gray-400 text-sm">Sócio Principal • Consultoria Lima</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-300 mb-6 italic">"O site institucional transmite confiança e profissionalismo. Já fechamos 3 contratos grandes através do formulário de contato."</p>
+                    
+                    <div class="flex items-center justify-between">
+                        <div class="flex">
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                            <i class="fas fa-star text-yellow-500"></i>
+                        </div>
+                        <div class="px-4 py-2 bg-gradient-to-r from-green-500/20 to-emerald-900/20 rounded-full">
+                            <span class="text-green-400 font-bold">+300% Leads</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stats Banner -->
+            <div class="bg-gradient-to-r from-green-500/10 via-emerald-600/10 to-green-500/10 backdrop-blur-lg rounded-3xl p-8 border border-green-500/20">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-4">
+                        <div class="text-4xl font-bold text-green-400 mb-2">237%</div>
+                        <div class="text-gray-300">Aumento Médio em Conversão</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="text-4xl font-bold text-green-400 mb-2">98%</div>
+                        <div class="text-gray-300">Taxa de Satisfação</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="text-4xl font-bold text-green-400 mb-2">156</div>
+                        <div class="text-gray-300">Projetos Entregues</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="text-4xl font-bold text-green-400 mb-2">24/7</div>
+                        <div class="text-gray-300">Suporte Especializado</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section with Form -->
+    <section id="cta" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-green-400 to-emerald-400">
+                            Pronto para transformar
+                        </span>
+                        <br>
+                        <span class="text-white">seu negócio digital?</span>
+                    </h2>
+                    
+                    <p class="text-xl text-gray-300 mb-8">
+                        Solicite um orçamento personalizado e receba uma proposta estratégica em até <span class="text-green-400 font-bold">2 horas úteis</span>.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-gray-300">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Análise gratuita do seu site atual</span>
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Proposta detalhada com estratégias</span>
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Cronograma de implementação</span>
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Garantia de resultados mensuráveis</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/5574981264470?text=Olá! Quero transformar meu negócio digital!" target="_blank" class="px-8 py-4 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-xl shadow-2xl shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 flex items-center justify-center hover-lift">
+                            <i class="fab fa-whatsapp mr-2"></i>
+                            Falar com Especialista
+                        </a>
+                        
+                        <a href="tel:+5574981264470" class="px-8 py-4 bg-gray-900/50 border border-gray-700 text-white font-bold rounded-xl hover:border-green-500/50 transition-all duration-300 flex items-center justify-center hover-lift">
+                            <i class="fas fa-phone-alt mr-2"></i>
+                            (74) 9 8126-4470
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div>
+                    <form id="contactForm" class="bg-gradient-to-br from-gray-900/80 to-black/80 backdrop-blur-lg rounded-3xl p-8 border border-green-500/20 shadow-2xl shadow-green-500/10">
+                        <div class="flex items-center mb-6">
+                            <div class="p-3 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-900/20 mr-4">
+                                <i class="fas fa-envelope text-2xl text-green-400"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white">Solicitar Orçamento</h3>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-2">Nome Completo *</label>
+                                <input type="text" id="name" required class="w-full px-4 py-3 bg-gray-900/50 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-green-500 focus:ring-2 focus:ring-green-500/20 transition-all form-input" placeholder="Seu nome completo">
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-300 mb-2">Email *</label>
+                                    <input type="email" id="email" required class="w-full px-4 py-3 bg-gray-900/50 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-green-500 focus:ring-2 focus:ring-green-500/20 transition-all form-input" placeholder="seu@email.com">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-300 mb-2">Telefone/WhatsApp *</label>
+                                    <input type="tel" id="phone" required class="w-full px-4 py-3 bg-gray-900/50 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-green-500 focus:ring-2 focus:ring-green-500/20 transition-all form-input" placeholder="(00) 00000-0000">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-2">Serviço de Interesse *</label>
+                                <select id="service" class="w-full px-4 py-3 bg-gray-900/50 border border-gray-700 rounded-xl text-white focus:outline-none focus:border-green-500 focus:ring-2 focus:ring-green-500/20 transition-all form-input">
+                                    <option value="landing-page">Landing Page Otimizada</option>
+                                    <option value="site">Site Institucional Profissional</option>
+                                    <option value="ecommerce">E-commerce de Alta Conversão</option>
+                                    <option value="all">Todos os Serviços</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-2">Mensagem</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-3 bg-gray-900/50 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-green-500 focus:ring-2 focus:ring-green-500/20 transition-all form-input" placeholder="Descreva brevemente seu projeto...">Gostaria de solicitar um orçamento para criação de landing page/site/e-commerce.</textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full py-4 px-6 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-xl shadow-lg shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 group flex items-center justify-center hover-lift">
+                                <span>Enviar para WhatsApp</span>
+                                <i class="fab fa-whatsapp ml-2 group-hover:scale-110 transition-transform"></i>
+                            </button>
+                            
+                            <p class="text-center text-sm text-gray-400">
+                                Em até 2 horas úteis você receberá uma proposta detalhada via WhatsApp.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                    Perguntas <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-cyan-400">Frequentes</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Tire suas dúvidas sobre nossos serviços e metodologia
+                </p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item mb-4 bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800 hover:border-green-500/30 transition-all duration-300">
+                    <div class="faq-question flex items-center justify-between p-6 cursor-pointer">
+                        <h3 class="text-lg font-bold text-white">Quanto tempo leva para desenvolver uma landing page?</h3>
+                        <div class="flex-shrink-0 ml-4">
+                            <i class="fas fa-chevron-up text-green-400 faq-toggle"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-gray-300">Desenvolvemos landing pages premium em 5-7 dias úteis, incluindo estratégia, copywriting, design e otimização. Para projetos mais complexos, o prazo pode ser de 10-14 dias.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="faq-item mb-4 bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800 hover:border-green-500/30 transition-all duration-300">
+                    <div class="faq-question flex items-center justify-between p-6 cursor-pointer">
+                        <h3 class="text-lg font-bold text-white">Vocês garantem aumento na taxa de conversão?</h3>
+                        <div class="flex-shrink-0 ml-4">
+                            <i class="fas fa-chevron-up text-green-400 faq-toggle"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-gray-300">Sim! Garantimos um aumento mínimo de 50% na taxa de conversão, com média histórica de +237%. Se não atingirmos esse resultado, realizamos otimizações adicionais gratuitas até alcançar a meta.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="faq-item mb-4 bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800 hover:border-green-500/30 transition-all duration-300">
+                    <div class="faq-question flex items-center justify-between p-6 cursor-pointer">
+                        <h3 class="text-lg font-bold text-white">O preço inclui hospedagem e domínio?</h3>
+                        <div class="flex-shrink-0 ml-4">
+                            <i class="fas fa-chevron-up text-green-400 faq-toggle"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-gray-300">Nossos pacotes incluem configuração de hospedagem premium (recomendamos hospedagens específicas) e suporte na configuração do domínio. O custo do domínio e hospedagem são separados, mas oferecemos orientação completa.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="faq-item mb-4 bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800 hover:border-green-500/30 transition-all duration-300">
+                    <div class="faq-question flex items-center justify-between p-6 cursor-pointer">
+                        <h3 class="text-lg font-bold text-white">Como funciona o suporte pós-entrega?</h3>
+                        <div class="flex-shrink-0 ml-4">
+                            <i class="fas fa-chevron-up text-green-400 faq-toggle"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-gray-300">Oferecemos 30 dias de suporte gratuito para ajustes e treinamento. Após esse período, disponibilizamos planos de manutenção mensal com atualizações, backups e suporte técnico prioritário.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="faq-item mb-4 bg-gray-900/50 rounded-2xl overflow-hidden border border-gray-800 hover:border-green-500/30 transition-all duration-300">
+                    <div class="faq-question flex items-center justify-between p-6 cursor-pointer">
+                        <h3 class="text-lg font-bold text-white">Vocês trabalham com e-commerce de quais plataformas?</h3>
+                        <div class="flex-shrink-0 ml-4">
+                            <i class="fas fa-chevron-up text-green-400 faq-toggle"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-gray-300">Desenvolvemos e-commerces personalizados e também trabalhamos com as principais plataformas: Shopify, WooCommerce, Nuvemshop, Tray e outras. A escolha depende das necessidades específicas do seu negócio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 rounded-lg bg-gradient-to-r from-green-500 to-emerald-600 mr-3">
+                            <i class="fas fa-crown text-white"></i>
+                        </div>
+                        <span class="text-2xl font-black text-white">Stage7 Growth</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Transformamos cliques em clientes com estratégias avançadas de CRO, neurovendas e design persuasivo.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Serviços</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-green-400 transition-colors">Landing Pages</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-green-400 transition-colors">Sites Institucionais</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-green-400 transition-colors">E-commerces</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-green-400 transition-colors">Otimização CRO</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#hero" class="text-gray-400 hover:text-green-400 transition-colors">Início</a></li>
+                        <li><a href="#problem" class="text-gray-400 hover:text-green-400 transition-colors">Problema</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-green-400 transition-colors">Serviços</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-green-400 transition-colors">Resultados</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-green-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Contato</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-400">
+                            <i class="fab fa-whatsapp mr-2 text-green-400"></i>
+                            <a href="https://wa.me/5574981264470" target="_blank" class="hover:text-green-400 transition-colors">
+                                (74) 9 8126-4470
+                            </a>
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i class="fas fa-envelope mr-2 text-green-400"></i>
+                            <span>contato@stage7growth.com</span>
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i class="fas fa-clock mr-2 text-green-400"></i>
+                            <span>Seg - Sex: 9h às 18h</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center">
+                <p class="text-gray-500">
+                    © 2026 Stage7 Growth. Todos os direitos reservados.
+                    <br>
+                    <span class="text-sm">Transformando visitantes em clientes desde 2023.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div id="whatsappButton" class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/5574981264470?text=Olá! Gostaria de solicitar um orçamento para criação de landing page/site/e-commerce." target="_blank" class="block p-4 bg-gradient-to-r from-green-500 to-emerald-600 text-white rounded-full shadow-2xl shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 group pulse-animation">
+            <div class="relative">
+                <i class="fab fa-whatsapp text-2xl"></i>
+            </div>
+
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-24 right-6 z-50 p-3 bg-gradient-to-r from-green-500 to-emerald-600 text-white rounded-full shadow-2xl shadow-green-500/30 hover:shadow-green-500/50 hover:scale-110 transition-all duration-300 opacity-0" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-circle-up text-xl"></i>
+    </button>
+
+    <!-- Background Effects -->
+    <div class="fixed inset-0 pointer-events-none">
+        <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-green-500/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-emerald-600/5 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // WhatsApp Number
+        const WHATSAPP_NUMBER = "5574981264470";
+        
+        // Smooth scroll to section
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+        
+        // Back to top functionality
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.style.opacity = '1';
+                backToTopButton.style.pointerEvents = 'auto';
+            } else {
+                backToTopButton.style.opacity = '0';
+                backToTopButton.style.pointerEvents = 'none';
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                faqItem.classList.toggle('active');
+                
+                // Close other FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem && item.classList.contains('active')) {
+                        item.classList.remove('active');
+                    }
+                });
+            });
+        });
+        
+        // Contact Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            // Map service value to readable text
+            let serviceText = '';
+            switch(service) {
+                case 'landing-page':
+                    serviceText = 'Landing Page';
+                    break;
+                case 'site':
+                    serviceText = 'Site Institucional';
+                    break;
+                case 'ecommerce':
+                    serviceText = 'E-commerce';
+                    break;
+                case 'all':
+                    serviceText = 'Todos os Serviços';
+                    break;
+            }
+            
+            // Format WhatsApp message
+            const whatsappMessage = `*Nova Solicitação de Orçamento - Stage7 Growth*%0A%0A*Nome:* ${name}%0A*Email:* ${email}%0A*Telefone:* ${phone}%0A*Serviço de Interesse:* ${serviceText}%0A*Mensagem:* ${message}`;
+            
+            // Open WhatsApp
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMessage}`, '_blank');
+            
+            // Reset form
+            this.reset();
+            document.getElementById('message').value = 'Gostaria de solicitar um orçamento para criação de landing page/site/e-commerce.';
+            
+            // Show success message (optional)
+            alert('Formulário enviado com sucesso! Você será redirecionado para o WhatsApp.');
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const id = this.getAttribute('href').substring(1);
+                scrollToSection(id);
+            });
+        });
+        
+        // Initialize animations on scroll
+        function initAnimations() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe elements you want to animate
+            document.querySelectorAll('.faq-item, .hover-lift').forEach(el => {
+                observer.observe(el);
+            });
+        }
+        
+        // Initialize when page loads
+        window.addEventListener('DOMContentLoaded', initAnimations);
+    </script>
+</body>
+</html>
